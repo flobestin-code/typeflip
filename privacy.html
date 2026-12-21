@@ -1,57 +1,566 @@
-<!doctype html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Typeflip · Privacy</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typeflip — Privacy Policy</title>
 <style>
-:root{color-scheme:light dark; font:17px/1.58 -apple-system,BlinkMacSystemFont,sans-serif}
-body{max-width:740px;margin:6vh auto;padding:0 6vw 10vh}h1{font-size:2.35em;line-height:1.12;letter-spacing:-.03em}
-h2{font-size:1.25em;margin:1.65em 0 .4em}p{margin:.65em 0} a{color:light-dark(#5933ba,#c6baff)}
-header{display:flex;justify-content:space-between;align-items:center}strong{font-weight:600}small{opacity:.72}
-article{margin-top:42px;border-top:1px solid #9995}nav{display:flex;gap:14px}
-nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;margin-top:22px}
- nav a{text-decoration:none}a{color:#5130aa}h1{font-size:clamp(28px,5vw,41px)}
- .brand{font-weight:700;font-size:22px;color:inherit}article,section{scroll-margin:20px}
- .mail{display:inline-block;margin:12px 0;font-weight:600}
- @media(prefers-color-scheme:dark){a{color:#c8baff}}
- </style><body><div class="brand">Typeflip · Illia Basov</div><nav><a href="#en">English</a><a href="#ru">Русский</a><a href="#uk">Українська</a><a href="#es">Español</a><a href="#it">Italiano</a><a href="#de">Deutsch</a><a href="#fr">Français</a><a href="#pt">Português</a><a href="#pl">Polski</a></nav>
-<article id="en"><h1>Privacy in Typeflip</h1><p><b>macOS 27.3+</b> · Privacy &amp; Security → System &amp; App Protection Override → Typeflip. Choose apps or revoke access here.</p><p><b>macOS 13–27.2</b> · Privacy &amp; Security → Accessibility → Typeflip.</p><p>When enabled, undo the same word after a space three times in one session to save it on this Mac. Saved words remain exceptions until removed.</p>
-<small>Illia Basov · 15 December 2026</small>
-<p>Typeflip checks text on your Mac. It does not transmit what you type to the developer, run advertising or analytics, or use third-party tracking services. The app has no network client entitlement.</p>
-<h2>Keyboard, selection and clipboard</h2>
-<p>The welcome demo uses the text you enter in its own field. For system-wide corrections and shortcuts, Typeflip uses macOS permission to observe key presses, determine the active app and input source and replace text. It uses macOS dictionaries and local word lists. It skips correction when macOS reports Secure Input or identifies the field as a secure text field. A third-party app may not identify a sensitive field correctly. Turn off automatic corrections or quit Typeflip when appropriate.</p>
-<p>Sentence capitalization checks the current word and up to 32 preceding UTF-16 units near the insertion point when available. This context is processed locally and discarded.</p>
-<p>On a manual conversion, Typeflip can read the selected text and the value of the focused field to check the replacement. When an app does not expose the selection, it may temporarily copy the selection and attempt to restore the previous clipboard. Paste as plain text also temporarily changes the clipboard. Clipboard managers and other apps may observe these changes.</p>
-<h2>Storage and controls</h2>
-<p>Short typing history, the last correction, clipboard snapshots and cached dictionary results are held in memory during use. Quit the app to clear its working memory. Settings, per-app rules, manually excluded words, legacy exceptions from earlier versions, chosen dictionaries, the local count of corrected characters and onboarding and review preferences persist in the app’s local preferences across launches. You can remove individual words and rules in Settings. To stop the app completely, choose Quit Typeflip in its menu.</p>
-<h2>Purchases and reviews</h2>
-<p>Apple handles trial registration, payments, restores, ratings and reviews under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. Typeflip reads verified StoreKit purchases and dates to determine access. It does not receive your payment card details. Deleting preferences does not cancel a purchase or reset a trial. The trial does not renew or charge you automatically.</p>
-<p><a href="index.html#en">Support and controls</a></p><p><a class="mail" href="mailto:solano@tuta.io?subject=Layout%20Flip">solano@tuta.io</a></p></article>
-
-<article id="ru" lang="ru"><h1>Конфиденциальность в Typeflip</h1><p><b>macOS 27.3+</b> · Конфиденциальность и безопасность → Обход защиты системы и приложений → Typeflip. Здесь можно выбрать программы или отозвать доступ.</p><p><b>macOS 13–27.2</b> · Конфиденциальность и безопасность → Универсальный доступ → Typeflip.</p><p>Если включить эту настройку и трижды за один запуск отменить исправление одного слова после пробела, оно сохранится на Mac. Чтобы снова исправлять слово, удалите его из списка.</p><small>Illia Basov · 16 декабря 2026 г.</small>
-<p>Typeflip проверяет слова на Mac. Программа не передаёт разработчику набранный текст, не показывает рекламу, не использует аналитику или сторонние службы отслеживания. У неё нет разрешения на исходящие сетевые соединения.</p>
-<h2>Клавиатура и буфер обмена</h2>
-<p>В пробном поле обрабатывается введённое в него слово. Для работы в других приложениях разрешение macOS позволяет отслеживать нажатия, определять активное приложение и раскладку, заменять текст. Используются словари macOS и встроенные списки. Исправление пропускается, если система сообщает о защищённом вводе или распознаёт поле пароля. Стороннее приложение может не пометить такое поле. При необходимости отключите исправления или завершите Typeflip.</p>
-<p>Для заглавной буквы программа по возможности проверяет слово и до 32 единиц UTF-16 перед ним. Этот фрагмент обрабатывается локально и не сохраняется.</p>
-<p>По вашей команде Typeflip может прочитать выделение и значение поля для проверки результата. Если выделение недоступно, программа может временно скопировать его и попытаться восстановить исходный буфер обмена. При вставке без форматирования буфер тоже меняется. Другие программы, включая менеджеры буфера обмена, могут заметить изменения.</p>
-<h2>Что сохраняется</h2>
-<p>Недавние слова, последняя замена, временные копии буфера и результаты проверки хранятся в оперативной памяти до очистки или завершения программы. Между запусками на Mac сохраняются настройки, правила, исключения, исключения из прошлых версий, выбранные словари, счётчик исправленных символов и отметки о показе знакомства и запроса оценки. Удалить слова и правила можно в настройках. Чтобы прекратить работу полностью, завершите Typeflip через меню.</p>
-<h2>Покупки и отзывы</h2>
-<p>Пробный доступ, платежи, восстановление покупок и отзывы обслуживает Apple по своей <a href="https://www.apple.com/legal/privacy/">политике конфиденциальности</a>. Для проверки доступа программа получает подтверждение и даты операций StoreKit. Реквизиты карты ей недоступны. Удаление настроек не отменяет покупку и не продлевает пробный период. Автоматического списания нет.</p>
-<p><a href="index.html#ru">Помощь</a></p><p><a class="mail" href="mailto:solano@tuta.io?subject=Layout%20Flip">solano@tuta.io</a></p></article>
-<section id="uk" lang="uk"><h1>Політика конфіденційності · Typeflip</h1><p><b>macOS 27.3+</b> · Приватність і безпека → Обхід захисту системи та програм → Typeflip. Тут можна вибрати програми або відкликати дозвіл.</p><p><b>macOS 13–27.2</b> · Приватність і безпека → Доступність → Typeflip.</p><p>Якщо тричі за один сеанс скасувати виправлення слова після пробілу, воно збережеться на Mac за ввімкненої функції. Видаліть слово зі списку, щоб відновити виправлення.</p><p>Для перевірки використовуються словники macOS без доступу до інтернету.</p><p>Недавні слова в оперативній пам’яті. Винятки можна змінити в розділі «Слова».</p><p>Для заміни виділення або вставлення без форматування може тимчасово змінюватися буфер обміну. Менеджери буфера можуть побачити ці зміни. Налаштування, правила та слова зберігаються локально. Прибрати слова й правила можна в налаштуваннях, а дозвіл відкликати в macOS. Apple обробляє покупки та відгуки. Розробник не отримує введений текст або реквізити картки.</p><p><a href="#en">English · Full policy</a> · <a href="index.html#uk">Підтримка</a></p><p>Написати розробнику · <a class="mail" href="mailto:solano@tuta.io?subject=Layout%20Flip">solano@tuta.io</a></p></section>
-<section id="es" lang="es"><h1>Política de privacidad · Typeflip</h1><p><b>macOS 27.3+</b> · Privacidad y seguridad → Protección del sistema y las apps → Typeflip. Aquí puedes elegir apps o revocar el permiso.</p><p><b>macOS 13–27.2</b> · Privacidad y seguridad → Accesibilidad → Typeflip.</p><p>Si activas esta opción y deshaces tres veces en una sesión la corrección de la misma palabra tras un espacio, se guardará en el Mac. Elimínala para volver a corregirla.</p><p>Las palabras se comprueban sin conexión con los diccionarios de macOS.</p><p>Las palabras recientes quedan en memoria. Gestiona las excepciones en Palabras.</p><p>La conversión de texto seleccionado y el pegado sin formato pueden cambiar temporalmente el portapapeles. Otras apps pueden ver estos cambios. Los ajustes, las reglas y las palabras se guardan en el Mac. Puedes borrar reglas y palabras en Ajustes y revocar el acceso en macOS. Apple gestiona las compras y reseñas. El desarrollador no recibe tus textos ni los datos de tu tarjeta.</p><p><a href="#en">English · Full policy</a> · <a href="index.html#es">Soporte</a></p><p>Escribir al desarrollador · <a class="mail" href="mailto:solano@tuta.io?subject=Layout%20Flip">solano@tuta.io</a></p></section>
-<section id="it" lang="it"><h1>Informativa sulla privacy · Typeflip</h1><p><b>macOS 27.3+</b> · Privacy e sicurezza → Ignora protezioni di sistema e app → Typeflip. Qui puoi scegliere le app o revocare il permesso.</p><p><b>macOS 13–27.2</b> · Privacy e sicurezza → Accessibilità → Typeflip.</p><p>Se attivi la funzione e annulli tre volte nella stessa sessione la correzione della stessa parola dopo lo spazio, questa viene salvata sul Mac. Rimuovila per riattivare la correzione.</p><p>Le parole vengono verificate offline con i dizionari di macOS.</p><p>Le parole recenti restano in memoria. Gestisci le eccezioni in Parole.</p><p>La conversione della selezione e la funzione Incolla senza formattazione possono modificare temporaneamente gli appunti. Altre app possono vedere le modifiche. Impostazioni, regole e parole restano sul Mac. Puoi eliminare parole e regole nelle impostazioni e revocare il permesso in macOS. Apple gestisce acquisti e recensioni. Lo sviluppatore non riceve il testo digitato o i dati della carta.</p><p><a href="#en">English · Full policy</a> · <a href="index.html#it">Assistenza</a></p><p>Scrivi allo sviluppatore · <a class="mail" href="mailto:solano@tuta.io?subject=Layout%20Flip">solano@tuta.io</a></p></section>
-<section id="de" lang="de"><h1>Datenschutzrichtlinie · Typeflip</h1><p><b>macOS 27.3+</b> · Datenschutz &amp; Sicherheit → System- und App-Schutz → Typeflip. Hier kannst du Apps auswählen oder den Zugriff entziehen.</p><p><b>macOS 13–27.2</b> · Datenschutz &amp; Sicherheit → Bedienungshilfen → Typeflip.</p><p>Bei aktivierter Option wird ein Wort auf diesem Mac gespeichert, wenn du seine Korrektur nach einem Leerzeichen dreimal pro Sitzung rückgängig machst. Entferne das Wort für erneute Korrekturen.</p><p>Die Wörterbücher von macOS prüfen Ihre Wörter offline.</p><p>Neue Wörter bleiben im Arbeitsspeicher. Ausnahmen stehen unter „Wörter“.</p><p>Die Zwischenablage kann beim Umwandeln einer Auswahl und beim Einfügen ohne Formatierung vorübergehend geändert werden. Andere Apps können dies bemerken. Einstellungen, Regeln und Wörter bleiben auf dem Mac. Sie können Regeln und Wörter in den Einstellungen löschen und die Berechtigung in macOS widerrufen. Apple verwaltet Käufe und Bewertungen. Der Entwickler bekommt weder Ihren Text noch Ihre Kartendaten.</p><p><a href="#en">English · Full policy</a> · <a href="index.html#de">Support</a></p><p>Entwickler kontaktieren · <a class="mail" href="mailto:solano@tuta.io?subject=Layout%20Flip">solano@tuta.io</a></p></section>
-<section id="fr" lang="fr"><h1>Politique de confidentialité · Typeflip</h1><p><b>macOS 27.3+</b> · Confidentialité et sécurité → Protection du système et des apps → Typeflip. Vous pouvez choisir les apps ou révoquer l’autorisation ici.</p><p><b>macOS 13–27.2</b> · Confidentialité et sécurité → Accessibilité → Typeflip.</p><p>Si cette option est activée, annulez trois fois la correction du même mot après une espace pendant une session pour le mémoriser sur ce Mac. Supprimez le mot pour rétablir les corrections.</p><p>Les dictionnaires de macOS vérifient les mots hors ligne.</p><p>Les mots récents restent en mémoire. Gérez les exceptions dans Mots.</p><p>La conversion de la sélection et le collage sans mise en forme peuvent modifier temporairement le presse-papiers. D’autres apps peuvent voir ces changements. Réglages, règles et mots restent sur le Mac. Supprimez les mots et règles dans les réglages et retirez l’autorisation dans macOS si nécessaire. Apple gère les achats et les avis. Le développeur ne reçoit ni vos textes ni vos données bancaires.</p><p><a href="#en">English · Full policy</a> · <a href="index.html#fr">Assistance</a></p><p>Écrire au développeur · <a class="mail" href="mailto:solano@tuta.io?subject=Layout%20Flip">solano@tuta.io</a></p></section>
-<section id="pt" lang="pt"><h1>Política de privacidade · Typeflip</h1><p><b>macOS 27.3+</b> · Privacidade e Segurança → Proteção do sistema e das aplicações → Typeflip. Aqui pode escolher aplicações ou revogar a permissão.</p><p><b>macOS 13–27.2</b> · Privacidade e Segurança → Acessibilidade → Typeflip.</p><p>Com a opção ativa, anule três vezes na mesma sessão a correção da mesma palavra após um espaço para a guardar neste Mac. Remova a palavra para voltar a corrigi-la.</p><p>As palavras são verificadas offline com os dicionários do macOS.</p><p>Palavras recentes ficam na memória. Gerencie as exceções em Palavras.</p><p>A conversão da seleção e a colagem sem formatação podem alterar temporariamente o conteúdo do porta-papéis. Outras aplicações podem ver as alterações. Definições, regras e palavras ficam no Mac. Pode apagar palavras e regras nas definições e revogar a permissão no macOS. A Apple gere compras e críticas. O programador não recebe o texto introduzido nem os dados do cartão.</p><p><a href="#en">English · Full policy</a> · <a href="index.html#pt">Suporte</a></p><p>Contactar o programador · <a class="mail" href="mailto:solano@tuta.io?subject=Layout%20Flip">solano@tuta.io</a></p></section>
-<section id="pl" lang="pl"><h1>Polityka prywatności · Typeflip</h1><p><b>macOS 27.3+</b> · Prywatność i ochrona → Ochrona systemu i aplikacji → Typeflip. Tutaj możesz wybrać aplikacje lub cofnąć uprawnienie.</p><p><b>macOS 13–27.2</b> · Prywatność i ochrona → Dostępność → Typeflip.</p><p>Gdy opcja jest włączona, trzykrotne cofnięcie poprawki tego samego słowa po spacji podczas jednej sesji zapisze je na Macu. Usuń słowo z listy, by przywrócić poprawki.</p><p>Słowa są sprawdzane offline za pomocą słowników macOS.</p><p>Ostatnie słowa są w pamięci. Wyjątki zmienisz w sekcji Słowa.</p><p>Konwersja zaznaczenia i wklejanie bez formatowania mogą tymczasowo zmienić schowek. Inne aplikacje mogą widzieć te zmiany. Ustawienia, reguły i słowa pozostają na Macu. Reguły i słowa można usunąć w ustawieniach, a uprawnienie cofnąć w macOS. Apple obsługuje zakupy i recenzje. Deweloper nie otrzymuje tekstu ani danych karty.</p><p><a href="#en">English · Full policy</a> · <a href="index.html#pl">Pomoc</a></p><p>Napisz do dewelopera · <a class="mail" href="mailto:solano@tuta.io?subject=Layout%20Flip">solano@tuta.io</a></p></section><script>
-function chooseLanguage(){
- const l=location.hash.slice(1)||navigator.language.slice(0,2);
- const lang=document.getElementById(l)?l:"en";
- document.documentElement.lang=lang;
- document.querySelectorAll("article,section").forEach(s=>s.hidden=s.id!==lang);
- document.querySelectorAll("nav a").forEach(a=>a.style.fontWeight=a.hash==="#"+lang?"700":"400");
- window.scrollTo(0,0)
+:root {
+  --bg: linear-gradient(145deg, #fff4f7 0%, #f4eeff 52%, #ecebff 100%);
+  --surface: rgba(255, 255, 255, 0.90);
+  --surface-strong: #ffffff;
+  --border: #e6e0f0;
+  --ink: #1d1a26;
+  --muted: #6e6880;
+  --accent: #6838cf;
+  --accent-2: #ca3094;
+  --accent-soft: rgba(104, 56, 207, 0.10);
+  --ok-bg: rgba(24, 154, 92, 0.10);
+  --ok-ink: #137a49;
+  --shadow: 0 12px 32px rgba(56, 28, 108, 0.07);
+  color-scheme: light dark;
 }
-addEventListener("hashchange", chooseLanguage);
-addEventListener("load",chooseLanguage);
-chooseLanguage()
-</script></body></html>
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: linear-gradient(145deg, #1f1a2b 0%, #221b33 52%, #1b1d30 100%);
+    --surface: rgba(42, 37, 57, 0.90);
+    --surface-strong: #2a2539;
+    --border: #3b3450;
+    --ink: #f3f0fa;
+    --muted: #a8a2b8;
+    --accent: #bfa6ff;
+    --accent-2: #f07cc4;
+    --accent-soft: rgba(191, 166, 255, 0.14);
+    --ok-bg: rgba(52, 211, 153, 0.14);
+    --ok-ink: #6ee7b7;
+    --shadow: 0 14px 36px rgba(0, 0, 0, 0.34);
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font: 16px/1.62 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.topbar {
+  position: sticky; top: 0; z-index: 30;
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-inner {
+  max-width: 1120px; margin: 0 auto; padding: 12px 20px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px;
+  justify-content: space-between;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-weight: 700; font-size: 19px; letter-spacing: -0.02em; color: var(--ink);
+}
+.brand:hover { text-decoration: none; }
+.tf-icon { display: block; flex-shrink: 0; filter: drop-shadow(0 3px 8px rgba(104,56,207,.24)); }
+.top-links { display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 600; }
+.pill-link {
+  padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface-strong); color: var(--ink);
+}
+.pill-link:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.langbar {
+  display: flex; flex-wrap: wrap; gap: 4px; align-items: center;
+}
+.langbar a {
+  padding: 4px 9px; border-radius: 8px; font-size: 13px; font-weight: 600;
+  color: var(--muted); transition: background .15s, color .15s;
+}
+.langbar a:hover { background: var(--accent-soft); color: var(--accent); text-decoration: none; }
+.langbar a.active { background: var(--accent); color: #ffffff; }
+@media (prefers-color-scheme: dark) { .langbar a.active { color: #191326; } }
+.wrap {
+  max-width: 1120px; margin: 0 auto; padding: 28px 20px 72px;
+}
+.hero {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 24px; padding: 28px 30px; box-shadow: var(--shadow);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 20px;
+  margin-bottom: 26px;
+}
+.hero .tf-icon { width: 64px; height: 64px; }
+.hero-copy { flex: 1 1 320px; }
+.hero h1 { margin: 0 0 8px; font-size: clamp(26px, 3.6vw, 38px); line-height: 1.12; letter-spacing: -0.03em; }
+.hero p { margin: 0; color: var(--muted); font-size: 16.5px; max-width: 68ch; }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+  background: var(--accent-soft); color: var(--accent);
+}
+.badge.ok { background: var(--ok-bg); color: var(--ok-ink); }
+.layout {
+  display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: start;
+}
+.toc {
+  position: sticky; top: 82px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 18px; padding: 16px; box-shadow: var(--shadow);
+}
+.toc-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 10px 8px; }
+.toc a {
+  display: block; padding: 7px 10px; border-radius: 10px;
+  font-size: 14px; color: var(--muted); font-weight: 500;
+}
+.toc a:hover { background: var(--accent-soft); color: var(--accent); text-decoration: none; }
+.content { display: flex; flex-direction: column; gap: 18px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 20px; padding: 24px 26px; box-shadow: var(--shadow);
+  scroll-margin-top: 86px;
+}
+.card h2 {
+  margin: 0 0 12px; font-size: 20px; line-height: 1.25; letter-spacing: -0.02em;
+  display: flex; align-items: center; gap: 10px;
+}
+.card h2 .num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 26px; height: 26px; border-radius: 8px; font-size: 13px; font-weight: 700;
+  background: var(--accent-soft); color: var(--accent); flex-shrink: 0;
+}
+.card p { margin: 0 0 10px; }
+.card p:last-child { margin-bottom: 0; }
+.card ul { margin: 8px 0 10px; padding-left: 20px; }
+.card li { margin: 5px 0; }
+.callout {
+  margin-top: 12px; padding: 13px 16px; border-radius: 14px;
+  background: var(--accent-soft); border-left: 3px solid var(--accent);
+  font-size: 14.5px;
+}
+.callout.ok { background: var(--ok-bg); border-left-color: var(--ok-ink); }
+.footer {
+  margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+  font-size: 14px; color: var(--muted);
+}
+.lang-panel { display: none; }
+.lang-panel.active { display: block; }
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; }
+  .toc { position: static; display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px; padding: 10px; }
+  .toc-title { display: none; }
+  .toc a { white-space: nowrap; flex-shrink: 0; }
+  .hero { padding: 20px; }
+  .card { padding: 18px 20px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html" id="brand-link"><svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" class="tf-icon">
+  <defs>
+    <linearGradient id="tf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7790"/>
+      <stop offset="35%" stop-color="#e044a5"/>
+      <stop offset="72%" stop-color="#9239e9"/>
+      <stop offset="100%" stop-color="#553ade"/>
+    </linearGradient>
+    <linearGradient id="tf-cap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3ecff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#tf-bg)"/>
+  <rect x="13" y="15" width="38" height="35" rx="8.5" fill="#d9c3f7" opacity="0.72"/>
+  <rect x="13" y="13" width="38" height="34" rx="8.5" fill="url(#tf-cap)"/>
+  <g fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 25h21m-5.5-5 5.5 5-5.5 5" stroke="#ca3094"/>
+    <path d="M43 35H22m5.5-5-5.5 5 5.5 5" stroke="#6533d9"/>
+  </g>
+</svg><span>Typeflip</span></a>
+    <nav class="langbar" aria-label="Language"><a href="#en" data-lang="en">English</a><a href="#ru" data-lang="ru">Русский</a><a href="#uk" data-lang="uk">Українська</a><a href="#es" data-lang="es">Español</a><a href="#it" data-lang="it">Italiano</a><a href="#de" data-lang="de">Deutsch</a><a href="#fr" data-lang="fr">Français</a><a href="#pt" data-lang="pt">Português</a><a href="#pl" data-lang="pl">Polski</a></nav>
+    <div class="top-links"><a class="pill-link" id="other-page" href="index.html#en">Support &amp; Guide</a></div>
+  </div>
+</header>
+<main class="wrap">
+<article class="lang-panel active" id="en" lang="en" data-title="Typeflip — Privacy Policy" data-other="Support &amp; Guide">
+  <div class="hero">
+    <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" class="tf-icon">
+  <defs>
+    <linearGradient id="tf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7790"/>
+      <stop offset="35%" stop-color="#e044a5"/>
+      <stop offset="72%" stop-color="#9239e9"/>
+      <stop offset="100%" stop-color="#553ade"/>
+    </linearGradient>
+    <linearGradient id="tf-cap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3ecff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#tf-bg)"/>
+  <rect x="13" y="15" width="38" height="35" rx="8.5" fill="#d9c3f7" opacity="0.72"/>
+  <rect x="13" y="13" width="38" height="34" rx="8.5" fill="url(#tf-cap)"/>
+  <g fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 25h21m-5.5-5 5.5 5-5.5 5" stroke="#ca3094"/>
+    <path d="M43 35H22m5.5-5-5.5 5 5.5 5" stroke="#6533d9"/>
+  </g>
+</svg>
+    <div class="hero-copy">
+      <h1>Privacy Policy</h1>
+      <p>Typeflip checks and fixes keyboard layouts strictly on your device. We collect no personal data, run no analytics or ads, and never transmit what you type.</p>
+      <div class="badges"><span class="badge ok">Data Not Collected</span><span class="badge">100% Offline Processing</span><span class="badge">Effective: 21 December 2026</span></div>
+    </div>
+  </div>
+  <div class="layout">
+    <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><a href="#en-summary">1. Summary &amp; “Data Not Collected”</a><a href="#en-keyboard">2. Keyboard Input, Accessibility &amp; Clipboard</a><a href="#en-secure">3. Password Fields &amp; Secure Input</a><a href="#en-storage">4. Local Storage, Retention &amp; Deletion</a><a href="#en-purchases">5. Purchases, Trials &amp; Store Reviews</a><a href="#en-support">6. Support Emails</a><a href="#en-rights">7. Children’s Privacy &amp; International Users (GDPR / UK GDPR / CCPA)</a><a href="#en-changes">8. Policy Changes &amp; Contact</a></aside>
+    <div class="content"><section class="card" id="en-summary"><h2><span class="num">1</span>Summary &amp; “Data Not Collected”</h2><p>Under Apple App Store Privacy definitions (App Privacy / Nutrition Labels), Typeflip is a <strong>Data Not Collected</strong> application. We do not collect, store, sell, rent, or share any personal data, usage analytics, crash telemetry, or advertising identifiers.</p><p>Typeflip contains zero third-party SDKs, trackers, or analytics libraries. The macOS App Store build has no network client entitlement of its own; the only network communication occurs inside Apple’s StoreKit framework when you start a trial, purchase, or restore a purchase.</p><div class="callout ok">Plain-language promise: what you type stays on your Mac or Windows PC. Typeflip has no servers.</div></section><section class="card" id="en-keyboard"><h2><span class="num">2</span>Keyboard Input, Accessibility &amp; Clipboard</h2><p>To detect and correct words typed in the wrong keyboard layout in real time, Typeflip requests <strong>Accessibility</strong> permission on macOS (System Settings → Privacy &amp; Security → Accessibility) and processes keyboard events on Windows. This permission is used <strong>solely</strong> to recognize the word you just typed, determine the active app and input source, and replace the word when a layout mismatch is detected.</p><p>All text analysis runs transiently in volatile memory (RAM) using local system dictionaries and 8 bundled frequency tables (EN, RU, UK, DE, IT, ES, FR, PL). Typed text is <strong>never logged to disk</strong>, never sent over the internet, and never shared with anyone.</p><ul><li>Welcome demo: works inside its own test field without system-wide keyboard access.</li><li>Sentence capitalization: may inspect up to 32 preceding characters near the cursor in memory to detect sentence boundaries; this context is immediately discarded.</li><li>Manual conversion (Double Shift / shortcut): reads the selected text to convert it. In apps that do not expose selection via Accessibility, Typeflip may briefly copy the selection and restore your previous clipboard. Clipboard managers may observe that temporary swap.</li></ul></section><section class="card" id="en-secure"><h2><span class="num">3</span>Password Fields &amp; Secure Input</h2><p>Typeflip automatically skips correction whenever macOS reports <strong>Secure Input</strong> or identifies a focused field as a password or secure text field, and likewise avoids password fields on Windows. It never reads, records, or alters passwords or sensitive credentials.</p><p>Because a third-party app may occasionally fail to mark a sensitive field as secure, you can pause Typeflip from the menu bar / system tray or quit it at any time.</p></section><section class="card" id="en-storage"><h2><span class="num">4</span>Local Storage, Retention &amp; Deletion</h2><p>Typeflip keeps only your own configuration strictly on your computer. Nothing is uploaded or synced to developer servers:</p><ul><li>App settings (selected layouts, sensitivity, shortcuts, sound preferences, interface language).</li><li>Per-app rules (apps where automatic conversion is turned off or enabled).</li><li>Your unified Words list (words you manually added or that Typeflip learned after you undid a correction).</li><li>A local counter of corrected characters and onboarding/review display flags.</li><li>Short working memory (the current word buffer and last undo entry) lives only in RAM and is wiped immediately when you quit Typeflip.</li></ul><div class="callout">How to delete your local data: remove individual words or app rules in Settings → Words / Apps; quit Typeflip and delete its local preferences folder (macOS: ~/Library/Containers/com.layoutflip.app or UserDefaults; Windows: %APPDATA%\Typeflip\settings.json); or uninstall the app.</div></section><section class="card" id="en-purchases"><h2><span class="num">5</span>Purchases, Trials &amp; Store Reviews</h2><p>On macOS (Mac App Store), Apple handles the 7-day free trial, one-time purchase, Restore Purchases, refunds, and App Store reviews under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>. Typeflip only reads Apple-verified StoreKit transaction records on-device to unlock features.</p><p>On Windows (Microsoft Store, when distributed there), Microsoft handles billing and licensing under <a href="https://privacy.microsoft.com/">Microsoft’s Privacy Statement</a>. Typeflip never receives or stores your payment card or billing information.</p></section><section class="card" id="en-support"><h2><span class="num">6</span>Support Emails</h2><p>If you voluntarily email support at <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>, we use your email address and message solely to respond to your inquiry and resolve technical issues. We never share support emails with third parties and will delete your correspondence upon request.</p></section><section class="card" id="en-rights"><h2><span class="num">7</span>Children’s Privacy &amp; International Users (GDPR / UK GDPR / CCPA)</h2><p><strong>Children’s Privacy:</strong> Typeflip does not collect personal information from anyone, including children under 13 (or 16 in the EEA/UK).</p><p><strong>GDPR, UK GDPR &amp; CCPA:</strong> Because Typeflip processes text exclusively on your own device and does not collect or sell personal data, you retain full local control over your settings and word lists. For any privacy inquiry or deletion request regarding support emails, contact <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>.</p></section><section class="card" id="en-changes"><h2><span class="num">8</span>Policy Changes &amp; Contact</h2><p><strong>Effective date:</strong> 21 December 2026. If we ever change how Typeflip handles data, we will update this page and the effective date before releasing an updated build.</p><p><strong>Privacy &amp; Support Contact:</strong> <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></p></section></div>
+  </div>
+  <footer class="footer">
+    <span>Typeflip · Local-first privacy</span>
+    <span><a href="index.html#en">Support &amp; Guide</a> · <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></span>
+  </footer>
+</article><article class="lang-panel" id="ru" lang="ru" data-title="Typeflip — Политика конфиденциальности" data-other="Справка и руководство">
+  <div class="hero">
+    <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" class="tf-icon">
+  <defs>
+    <linearGradient id="tf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7790"/>
+      <stop offset="35%" stop-color="#e044a5"/>
+      <stop offset="72%" stop-color="#9239e9"/>
+      <stop offset="100%" stop-color="#553ade"/>
+    </linearGradient>
+    <linearGradient id="tf-cap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3ecff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#tf-bg)"/>
+  <rect x="13" y="15" width="38" height="35" rx="8.5" fill="#d9c3f7" opacity="0.72"/>
+  <rect x="13" y="13" width="38" height="34" rx="8.5" fill="url(#tf-cap)"/>
+  <g fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 25h21m-5.5-5 5.5 5-5.5 5" stroke="#ca3094"/>
+    <path d="M43 35H22m5.5-5-5.5 5 5.5 5" stroke="#6533d9"/>
+  </g>
+</svg>
+    <div class="hero-copy">
+      <h1>Политика конфиденциальности</h1>
+      <p>Typeflip проверяет и исправляет раскладку исключительно на вашем устройстве. Мы не собираем персональные данные, не ведём аналитику и никогда не передаём набранный текст.</p>
+      <div class="badges"><span class="badge ok">Данные не собираются</span><span class="badge">100% офлайн-обработка</span><span class="badge">Действует с 21 декабря 2026</span></div>
+    </div>
+  </div>
+  <div class="layout">
+    <aside class="toc" aria-label="Содержание"><div class="toc-title">Содержание</div><a href="#ru-summary">1. Кратко: «Данные не собираются»</a><a href="#ru-keyboard">2. Ввод с клавиатуры, Универсальный доступ и буфер обмена</a><a href="#ru-secure">3. Поля паролей и Secure Input</a><a href="#ru-storage">4. Локальное хранение, сроки и удаление данных</a><a href="#ru-purchases">5. Покупки, пробный период и отзывы</a><a href="#ru-support">6. Обращения в поддержку</a><a href="#ru-rights">7. Конфиденциальность детей и права пользователей (GDPR / UK GDPR / CCPA)</a><a href="#ru-changes">8. Изменения политики и контакты</a></aside>
+    <div class="content"><section class="card" id="ru-summary"><h2><span class="num">1</span>Кратко: «Данные не собираются»</h2><p>По классификации Apple App Store (App Privacy / ярлыки конфиденциальности) Typeflip относится к категории <strong>«Данные не собираются» (Data Not Collected)</strong>. Мы не собираем, не храним, не продаём и не передаём персональные данные, статистику использования, телеметрию сбоев или рекламные идентификаторы.</p><p>В Typeflip нет сторонних SDK, трекеров и систем аналитики. Сборка для Mac App Store не имеет права сетевого клиента: единственный обмен с сетью происходит внутри системного фреймворка Apple StoreKit при оформлении пробного периода, покупке или восстановлении покупок.</p><div class="callout ok">Простое правило: всё, что вы печатаете, остаётся на вашем Mac или ПК с Windows. У Typeflip нет собственных серверов.</div></section><section class="card" id="ru-keyboard"><h2><span class="num">2</span>Ввод с клавиатуры, Универсальный доступ и буфер обмена</h2><p>Чтобы распознавать и исправлять слова в неверной раскладке на лету, Typeflip запрашивает разрешение <strong>«Универсальный доступ»</strong> в macOS (Системные настройки → Конфиденциальность и безопасность → Универсальный доступ) и обрабатывает события клавиатуры в Windows. Это разрешение используется <strong>исключительно</strong> для распознавания только что набранного слова, определения активного приложения и раскладки и замены слова при ошибке.</p><p>Весь анализ выполняется временно в оперативной памяти (ОЗУ) с использованием локальных системных словарей и 8 встроенных частотных таблиц (EN, RU, UK, DE, IT, ES, FR, PL). Набранный текст <strong>никогда не записывается на диск</strong>, не отправляется в интернет и никому не передаётся.</p><ul><li>Пробное поле в окне знакомства работает само по себе и не требует системного доступа к клавиатуре.</li><li>Заглавная буква в начале предложения: приложение может локально проверить до 32 предыдущих символов рядом с курсором в памяти и сразу отбросить этот контекст.</li><li>Ручное преобразование выделения (двойной Shift / сочетание клавиш): читает выделенный текст. Если приложение не отдаёт выделение через Accessibility, Typeflip может ненадолго скопировать выделение и восстановить прежний буфер обмена. Менеджеры буфера обмена могут заметить эту временную замену.</li></ul></section><section class="card" id="ru-secure"><h2><span class="num">3</span>Поля паролей и Secure Input</h2><p>Typeflip автоматически пропускает ввод, когда macOS включает режим <strong>Secure Input</strong> или помечает поле как пароль/защищённое поле, а также пропускает поля паролей в Windows. Пароли и секретные данные не читаются, не сохраняются и не изменяются.</p><p>Если сторонняя программа некорректно пометила чувствительное поле, вы всегда можете поставить Typeflip на паузу из строки меню / трея или полностью закрыть приложение.</p></section><section class="card" id="ru-storage"><h2><span class="num">4</span>Локальное хранение, сроки и удаление данных</h2><p>Typeflip хранит на вашем компьютере только ваши собственные настройки. Ничего не загружается на серверы разработчика:</p><ul><li>Настройки приложения (раскладки, чувствительность, сочетания клавиш, звуки, язык интерфейса).</li><li>Правила для приложений (в каких программах автоисправление отключено или включено).</li><li>Ваш единый список слов (добавленные вручную и слова, которые Typeflip запомнил после отмены исправления).</li><li>Локальный счётчик исправленных символов и служебные флаги показа окна знакомства.</li><li>Краткий рабочий буфер (текущее слово и последняя отмена) живёт только в ОЗУ и мгновенно очищается при выходе из Typeflip.</li></ul><div class="callout">Как удалить локальные данные: удалите отдельные слова или правила в «Настройки → Слова / Приложения»; закройте Typeflip и удалите файл локальных настроек (macOS: контейнер ~/Library/Containers/com.layoutflip.app или настройки приложения; Windows: %APPDATA%\Typeflip\settings.json) либо удалите приложение.</div></section><section class="card" id="ru-purchases"><h2><span class="num">5</span>Покупки, пробный период и отзывы</h2><p>На macOS (Mac App Store) 7-дневный бесплатный пробный период, разовую покупку, восстановление покупок, возвраты и отзывы обрабатывает Apple по <a href="https://www.apple.com/legal/privacy/">Политике конфиденциальности Apple</a>. Typeflip читает на устройстве только подписанные Apple чеки StoreKit для проверки доступа.</p><p>На Windows (при распространении через Microsoft Store) оплату и лицензирование обрабатывает Microsoft по <a href="https://privacy.microsoft.com/">Заявлению о конфиденциальности Microsoft</a>. Typeflip никогда не получает и не хранит данные вашей банковской карты.</p></section><section class="card" id="ru-support"><h2><span class="num">6</span>Обращения в поддержку</h2><p>Если вы добровольно напишете в поддержку на <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>, ваш адрес электронной почты и текст письма используются только для ответа и решения вашего вопроса. Мы не передаём переписку третьим лицам и удаляем её по вашему запросу.</p></section><section class="card" id="ru-rights"><h2><span class="num">7</span>Конфиденциальность детей и права пользователей (GDPR / UK GDPR / CCPA)</h2><p><strong>Дети:</strong> Typeflip не собирает персональные данные ни у кого, включая детей младше 13 лет (или 16 лет в ЕЭЗ/Великобритании).</p><p><strong>GDPR, UK GDPR и CCPA:</strong> поскольку Typeflip обрабатывает текст исключительно локально на вашем устройстве и не собирает и не продаёт персональные данные, вы полностью контролируете свои настройки и списки слов. По вопросам конфиденциальности или удаления переписки с поддержкой пишите на <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>.</p></section><section class="card" id="ru-changes"><h2><span class="num">8</span>Изменения политики и контакты</h2><p><strong>Дата вступления в силу:</strong> 21 декабря 2026 года. При изменении принципов работы с данными мы заранее обновим эту страницу и дату редакции до выхода новой сборки.</p><p><strong>Связь по вопросам конфиденциальности и поддержки:</strong> <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></p></section></div>
+  </div>
+  <footer class="footer">
+    <span>Typeflip · Локальная приватность</span>
+    <span><a href="index.html#ru">Справка и руководство</a> · <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></span>
+  </footer>
+</article><article class="lang-panel" id="uk" lang="uk" data-title="Typeflip — Політика конфіденційності" data-other="Довідка й посібник">
+  <div class="hero">
+    <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" class="tf-icon">
+  <defs>
+    <linearGradient id="tf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7790"/>
+      <stop offset="35%" stop-color="#e044a5"/>
+      <stop offset="72%" stop-color="#9239e9"/>
+      <stop offset="100%" stop-color="#553ade"/>
+    </linearGradient>
+    <linearGradient id="tf-cap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3ecff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#tf-bg)"/>
+  <rect x="13" y="15" width="38" height="35" rx="8.5" fill="#d9c3f7" opacity="0.72"/>
+  <rect x="13" y="13" width="38" height="34" rx="8.5" fill="url(#tf-cap)"/>
+  <g fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 25h21m-5.5-5 5.5 5-5.5 5" stroke="#ca3094"/>
+    <path d="M43 35H22m5.5-5-5.5 5 5.5 5" stroke="#6533d9"/>
+  </g>
+</svg>
+    <div class="hero-copy">
+      <h1>Політика конфіденційності</h1>
+      <p>Typeflip перевіряє й виправляє розкладку виключно на вашому пристрої. Ми не збираємо персональні дані, не ведемо аналітику та ніколи не передаємо набраний текст.</p>
+      <div class="badges"><span class="badge ok">Дані не збираються</span><span class="badge">100% офлайн-обробка</span><span class="badge">Чинна з 21 грудня 2026</span></div>
+    </div>
+  </div>
+  <div class="layout">
+    <aside class="toc" aria-label="На цій сторінці"><div class="toc-title">На цій сторінці</div><a href="#uk-summary">1. Коротко: «Дані не збираються»</a><a href="#uk-keyboard">2. Введення з клавіатури, Доступність і буфер обміну</a><a href="#uk-secure">3. Поля паролів і Secure Input</a><a href="#uk-storage">4. Локальне зберігання та видалення даних</a><a href="#uk-purchases">5. Покупки, пробний період і відгуки</a><a href="#uk-support">6. Листи до підтримки</a><a href="#uk-rights">7. Конфіденційність дітей і міжнародні права (GDPR / UK GDPR / CCPA)</a><a href="#uk-changes">8. Зміни політики та контакти</a></aside>
+    <div class="content"><section class="card" id="uk-summary"><h2><span class="num">1</span>Коротко: «Дані не збираються»</h2><p>За класифікацією Apple App Store (App Privacy) Typeflip належить до категорії <strong>«Дані не збираються» (Data Not Collected)</strong>. Ми не збираємо, не зберігаємо, не продаємо і не передаємо персональні дані, аналітику використання, телеметрію збоїв або рекламні ідентифікатори.</p><p>У Typeflip немає сторонніх SDK чи трекерів. Збірка для Mac App Store не має дозволу мережевого клієнта: єдиний обмін із мережею відбувається всередині Apple StoreKit під час пробного періоду, покупки або відновлення покупок.</p><div class="callout ok">Просте правило: усе, що ви друкуєте, лишається на вашому Mac або ПК з Windows. Typeflip не має власних серверів.</div></section><section class="card" id="uk-keyboard"><h2><span class="num">2</span>Введення з клавіатури, Доступність і буфер обміну</h2><p>Щоб розпізнавати й виправляти слова в неправильній розкладці в реальному часі, Typeflip запитує дозвіл <strong>«Доступність» (Accessibility)</strong> у macOS (Системні параметри → Конфіденційність і безпека → Доступність) та обробляє події клавіатури у Windows. Дозвіл використовується <strong>виключно</strong> для розпізнавання щойно набраного слова, визначення активної програми й розкладки та заміни слова.</p><p>Аналіз виконується тимчасово в оперативній пам’яті (ОЗП) за допомогою системних словників і 8 вбудованих частотних таблиць (EN, RU, UK, DE, IT, ES, FR, PL). Набраний текст <strong>ніколи не записується на диск</strong>, не передається в інтернет і нікому не розкривається.</p><ul><li>Пробне поле у вікні знайомства працює локально без системного доступу до клавіатури.</li><li>Велика літера на початку речення: програма може локально перевірити до 32 попередніх символів біля курсора в пам’яті й одразу відкинути контекст.</li><li>Ручне перетворення виділення (подвійний Shift / скорочення): зчитує виділений текст. Якщо програма не надає виділення через Accessibility, Typeflip може ненадовго скопіювати його та відновити попередній буфер обміну.</li></ul></section><section class="card" id="uk-secure"><h2><span class="num">3</span>Поля паролів і Secure Input</h2><p>Typeflip автоматично пропускає введення, коли macOS активує <strong>Secure Input</strong> або позначає поле як захищене, а також пропускає поля паролів у Windows. Паролі ніколи не зчитуються і не змінюються.</p><p>Якщо стороння програма не позначила чутливе поле, ви завжди можете призупинити Typeflip із рядка меню / трею або закрити його.</p></section><section class="card" id="uk-storage"><h2><span class="num">4</span>Локальне зберігання та видалення даних</h2><p>Typeflip зберігає лише ваші власні параметри на вашому комп’ютері:</p><ul><li>Параметри програми (розкладки, чутливість, скорочення, звуки, мова інтерфейсу).</li><li>Правила для програм (винятки автовиправлення).</li><li>Ваш єдиний список слів (додані вручну та запам’ятані після скасування).</li><li>Локальний лічильник виправлених символів і прапорці знайомства.</li><li>Короткий робочий буфер живе лише в ОЗП і миттєво очищується після виходу з програми.</li></ul><div class="callout">Як видалити локальні дані: видаліть окремі слова чи правила в «Параметри → Слова / Програми»; видаліть файл локальних налаштувань (macOS: ~/Library/Containers/com.layoutflip.app; Windows: %APPDATA%\Typeflip\settings.json) або видаліть програму.</div></section><section class="card" id="uk-purchases"><h2><span class="num">5</span>Покупки, пробний період і відгуки</h2><p>У Mac App Store 7-денний пробний період, разову покупку, відновлення та відгуки обробляє Apple за <a href="https://www.apple.com/legal/privacy/">Політикою конфіденційності Apple</a>. У Microsoft Store (Windows) оплату обробляє Microsoft за <a href="https://privacy.microsoft.com/">Заявою про конфіденційність Microsoft</a>. Typeflip ніколи не отримує даних вашої платіжної картки.</p></section><section class="card" id="uk-support"><h2><span class="num">6</span>Листи до підтримки</h2><p>Якщо ви добровільно напишете на <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>, ваша адреса та повідомлення використовуються лише для відповіді і видаляються за вашим запитом.</p></section><section class="card" id="uk-rights"><h2><span class="num">7</span>Конфіденційність дітей і міжнародні права (GDPR / UK GDPR / CCPA)</h2><p><strong>Діти:</strong> Typeflip не збирає персональних даних ні від кого, включно з дітьми віком до 13 (або 16) років.</p><p><strong>GDPR, UK GDPR і CCPA:</strong> оскільки дані обробляються виключно на вашому пристрої і не збираються та не продаються, ви маєте повний локальний контроль. З питань конфіденційності пишіть на <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>.</p></section><section class="card" id="uk-changes"><h2><span class="num">8</span>Зміни політики та контакти</h2><p><strong>Дата набрання чинності:</strong> 21 грудня 2026 року. У разі змін ми оновимо цю сторінку та дату редакції до виходу оновлення.</p><p><strong>Контакт:</strong> <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></p></section></div>
+  </div>
+  <footer class="footer">
+    <span>Typeflip · Локальна приватність</span>
+    <span><a href="index.html#uk">Довідка й посібник</a> · <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></span>
+  </footer>
+</article><article class="lang-panel" id="es" lang="es" data-title="Typeflip — Política de privacidad" data-other="Ayuda y guía">
+  <div class="hero">
+    <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" class="tf-icon">
+  <defs>
+    <linearGradient id="tf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7790"/>
+      <stop offset="35%" stop-color="#e044a5"/>
+      <stop offset="72%" stop-color="#9239e9"/>
+      <stop offset="100%" stop-color="#553ade"/>
+    </linearGradient>
+    <linearGradient id="tf-cap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3ecff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#tf-bg)"/>
+  <rect x="13" y="15" width="38" height="35" rx="8.5" fill="#d9c3f7" opacity="0.72"/>
+  <rect x="13" y="13" width="38" height="34" rx="8.5" fill="url(#tf-cap)"/>
+  <g fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 25h21m-5.5-5 5.5 5-5.5 5" stroke="#ca3094"/>
+    <path d="M43 35H22m5.5-5-5.5 5 5.5 5" stroke="#6533d9"/>
+  </g>
+</svg>
+    <div class="hero-copy">
+      <h1>Política de privacidad</h1>
+      <p>Typeflip comprueba y corrige la distribución del teclado exclusivamente en tu dispositivo. No recopilamos datos personales, no usamos analíticas ni anuncios y nunca enviamos lo que escribes.</p>
+      <div class="badges"><span class="badge ok">Sin recopilación de datos</span><span class="badge">100% sin conexión</span><span class="badge">Vigente desde: 21 dic 2026</span></div>
+    </div>
+  </div>
+  <div class="layout">
+    <aside class="toc" aria-label="En esta página"><div class="toc-title">En esta página</div><a href="#es-summary">1. Resumen: «Datos no recopilados»</a><a href="#es-keyboard">2. Entrada de teclado, Accesibilidad y portapapeles</a><a href="#es-secure">3. Campos de contraseña y Entrada segura</a><a href="#es-storage">4. Almacenamiento local, retención y eliminación</a><a href="#es-purchases">5. Compras, prueba y reseñas</a><a href="#es-support">6. Correos de soporte</a><a href="#es-rights">7. Privacidad infantil y derechos internacionales (RGPD / CCPA)</a><a href="#es-changes">8. Cambios y contacto</a></aside>
+    <div class="content"><section class="card" id="es-summary"><h2><span class="num">1</span>Resumen: «Datos no recopilados»</h2><p>Según las definiciones de privacidad del App Store de Apple (App Privacy), Typeflip es una app de tipo <strong>Datos no recopilados (Data Not Collected)</strong>. No recopilamos, almacenamos, vendemos ni compartimos datos personales, telemetría, informes de fallos ni identificadores publicitarios.</p><p>Typeflip no incluye SDK ni rastreadores de terceros. La versión de Mac App Store no tiene permiso de cliente de red propio; las únicas conexiones de red las gestiona Apple mediante StoreKit para pruebas, compras o restauraciones.</p><div class="callout ok">Compromiso claro: lo que escribes permanece en tu Mac o PC con Windows. Typeflip no tiene servidores.</div></section><section class="card" id="es-keyboard"><h2><span class="num">2</span>Entrada de teclado, Accesibilidad y portapapeles</h2><p>Para detectar y corregir palabras escritas con la distribución equivocada en tiempo real, Typeflip solicita el permiso de <strong>Accesibilidad</strong> en macOS (Ajustes del Sistema → Privacidad y seguridad → Accesibilidad) y procesa eventos de teclado en Windows. Se usa <strong>únicamente</strong> para reconocer la palabra recién escrita, identificar la app y distribución activas y sustituir la palabra.</p><p>Todo el análisis ocurre de forma transitoria en la memoria RAM con diccionarios locales del sistema y 8 tablas de frecuencia integradas (EN, RU, UK, DE, IT, ES, FR, PL). El texto escrito <strong>nunca se guarda en disco</strong> ni se transmite por red.</p><ul><li>La demo de bienvenida funciona en su propio campo sin acceso global al teclado.</li><li>Mayúscula inicial de frase: puede leer en memoria hasta 32 caracteres anteriores junto al cursor y descartarlos al instante.</li><li>Conversión manual (doble Shift / atajo): lee el texto seleccionado; si la app no expone la selección por Accesibilidad, puede copiarla brevemente y restaurar el portapapeles anterior.</li></ul></section><section class="card" id="es-secure"><h2><span class="num">3</span>Campos de contraseña y Entrada segura</h2><p>Typeflip omite automáticamente la corrección cuando macOS activa <strong>Entrada segura (Secure Input)</strong> o marca un campo como contraseña, y también evita campos de contraseña en Windows. Nunca lee ni modifica contraseñas.</p><p>Si una app de terceros no marca un campo sensible, puedes pausar o cerrar Typeflip en cualquier momento desde la barra de menús o bandeja del sistema.</p></section><section class="card" id="es-storage"><h2><span class="num">4</span>Almacenamiento local, retención y eliminación</h2><p>Typeflip guarda únicamente tu propia configuración en tu ordenador:</p><ul><li>Preferencias de la app (distribuciones, sensibilidad, atajos, sonidos, idioma de interfaz).</li><li>Reglas por aplicación y tu lista unificada de Palabras (manuales y aprendidas tras deshacer).</li><li>Un contador local de caracteres corregidos y marcas de bienvenida.</li><li>La memoria de trabajo temporal (palabra actual y última corrección) vive solo en RAM y se borra al cerrar Typeflip.</li></ul><div class="callout">Cómo borrar tus datos locales: elimina palabras o reglas en Ajustes → Palabras / Apps, borra el archivo de preferencias locales (macOS: ~/Library/Containers/com.layoutflip.app; Windows: %APPDATA%\Typeflip\settings.json) o desinstala la app.</div></section><section class="card" id="es-purchases"><h2><span class="num">5</span>Compras, prueba y reseñas</h2><p>Apple gestiona la prueba gratuita de 7 días, el pago único, la restauración de compras y las reseñas en Mac App Store según la <a href="https://www.apple.com/legal/privacy/">Política de privacidad de Apple</a>. Microsoft gestiona las compras en Microsoft Store bajo la <a href="https://privacy.microsoft.com/">Declaración de privacidad de Microsoft</a>. Typeflip nunca recibe datos de tu tarjeta.</p></section><section class="card" id="es-support"><h2><span class="num">6</span>Correos de soporte</h2><p>Si nos escribes voluntariamente a <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>, usamos tu correo solo para responderte y lo eliminamos si nos lo solicitas.</p></section><section class="card" id="es-rights"><h2><span class="num">7</span>Privacidad infantil y derechos internacionales (RGPD / CCPA)</h2><p><strong>Menores:</strong> Typeflip no recopila datos personales de ninguna persona, incluidos menores de 13 (o 16) años.</p><p><strong>RGPD, UK GDPR y CCPA:</strong> al no recopilar ni vender datos personales, mantienes control local total. Para consultas o eliminación de correos de soporte, escribe a <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>.</p></section><section class="card" id="es-changes"><h2><span class="num">8</span>Cambios y contacto</h2><p><strong>Fecha de entrada en vigor:</strong> 21 de diciembre de 2026. Actualizaremos esta página y la fecha ante cualquier cambio.</p><p><strong>Contacto:</strong> <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></p></section></div>
+  </div>
+  <footer class="footer">
+    <span>Typeflip · Privacidad local</span>
+    <span><a href="index.html#es">Ayuda y guía</a> · <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></span>
+  </footer>
+</article><article class="lang-panel" id="it" lang="it" data-title="Typeflip — Informativa sulla privacy" data-other="Supporto e guida">
+  <div class="hero">
+    <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" class="tf-icon">
+  <defs>
+    <linearGradient id="tf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7790"/>
+      <stop offset="35%" stop-color="#e044a5"/>
+      <stop offset="72%" stop-color="#9239e9"/>
+      <stop offset="100%" stop-color="#553ade"/>
+    </linearGradient>
+    <linearGradient id="tf-cap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3ecff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#tf-bg)"/>
+  <rect x="13" y="15" width="38" height="35" rx="8.5" fill="#d9c3f7" opacity="0.72"/>
+  <rect x="13" y="13" width="38" height="34" rx="8.5" fill="url(#tf-cap)"/>
+  <g fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 25h21m-5.5-5 5.5 5-5.5 5" stroke="#ca3094"/>
+    <path d="M43 35H22m5.5-5-5.5 5 5.5 5" stroke="#6533d9"/>
+  </g>
+</svg>
+    <div class="hero-copy">
+      <h1>Informativa sulla privacy</h1>
+      <p>Typeflip verifica e corregge il layout della tastiera esclusivamente sul tuo dispositivo. Non raccogliamo dati personali, non usiamo analisi né pubblicità e non inviamo mai ciò che scrivi.</p>
+      <div class="badges"><span class="badge ok">Nessun dato raccolto</span><span class="badge">100% offline</span><span class="badge">In vigore dal: 21 dic 2026</span></div>
+    </div>
+  </div>
+  <div class="layout">
+    <aside class="toc" aria-label="In questa pagina"><div class="toc-title">In questa pagina</div><a href="#it-summary">1. Riepilogo: «Dati non raccolti»</a><a href="#it-keyboard">2. Input da tastiera, Accessibilità e appunti</a><a href="#it-secure">3. Campi password e Input sicuro</a><a href="#it-storage">4. Archiviazione locale e cancellazione</a><a href="#it-purchases">5. Acquisti, prova e recensioni</a><a href="#it-support">6. Email di supporto</a><a href="#it-rights">7. Minori e diritti internazionali (GDPR / UK GDPR / CCPA)</a><a href="#it-changes">8. Modifiche e contatti</a></aside>
+    <div class="content"><section class="card" id="it-summary"><h2><span class="num">1</span>Riepilogo: «Dati non raccolti»</h2><p>Secondo le definizioni di Apple App Store (App Privacy), Typeflip è un’app <strong>Dati non raccolti (Data Not Collected)</strong>. Non raccogliamo, conserviamo, vendiamo né condividiamo dati personali, statistiche d’uso, telemetria di crash o identificatori pubblicitari.</p><p>Typeflip non include SDK o tracker di terze parti. La build del Mac App Store non dispone di autorizzazione di rete propria: le uniche richieste di rete avvengono tramite Apple StoreKit per prova gratuita, acquisto o ripristino.</p><div class="callout ok">In parole semplici: tutto ciò che digiti resta sul tuo Mac o PC Windows. Typeflip non ha server.</div></section><section class="card" id="it-keyboard"><h2><span class="num">2</span>Input da tastiera, Accessibilità e appunti</h2><p>Per rilevare e correggere in tempo reale parole digitate con il layout sbagliato, Typeflip richiede il permesso di <strong>Accessibilità</strong> su macOS (Impostazioni di Sistema → Privacy e sicurezza → Accessibilità) ed elabora gli eventi tastiera su Windows. Questo permesso è usato <strong>esclusivamente</strong> per riconoscere la parola appena digitata, rilevare app e layout attivi e sostituire la parola.</p><p>L’analisi avviene temporaneamente nella memoria volatile (RAM) tramite dizionari locali di sistema e 8 tabelle di frequenza integrate (EN, RU, UK, DE, IT, ES, FR, PL). Il testo digitato <strong>non viene mai salvato su disco</strong> né trasmesso in rete.</p><ul><li>La demo iniziale funziona nel proprio campo senza accesso di sistema alla tastiera.</li><li>Maiuscola di inizio frase: può esaminare in memoria fino a 32 caratteri precedenti vicino al cursore e scartarli subito.</li><li>Conversione manuale (doppio Maiusc / scorciatoia): legge il testo selezionato; se un’app non espone la selezione, può copiarla brevemente e ripristinare gli appunti precedenti.</li></ul></section><section class="card" id="it-secure"><h2><span class="num">3</span>Campi password e Input sicuro</h2><p>Typeflip disattiva automaticamente la correzione quando macOS segnala <strong>Secure Input</strong> o identifica un campo password, e ignora i campi password su Windows. Non legge né modifica mai le password.</p><p>Se un’app di terze parti non contrassegna un campo sensibile, puoi mettere in pausa o chiudere Typeflip in qualsiasi momento dalla barra dei menu o dall’area di notifica.</p></section><section class="card" id="it-storage"><h2><span class="num">4</span>Archiviazione locale e cancellazione</h2><p>Typeflip conserva solo le tue impostazioni sul tuo computer:</p><ul><li>Preferenze dell’app (layout, sensibilità, scorciatoie, suoni, lingua dell’interfaccia).</li><li>Regole per app ed elenco Parole unificato (manuali e apprese dopo l’annullamento).</li><li>Un contatore locale dei caratteri corretti e gli stati della guida iniziale.</li><li>La memoria di lavoro (parola corrente e ultimo annullamento) risiede solo in RAM e viene azzerata alla chiusura dell’app.</li></ul><div class="callout">Come eliminare i dati locali: rimuovi parole o regole in Impostazioni → Parole / App, elimina il file delle preferenze locali (macOS: ~/Library/Containers/com.layoutflip.app; Windows: %APPDATA%\Typeflip\settings.json) oppure disinstalla l’app.</div></section><section class="card" id="it-purchases"><h2><span class="num">5</span>Acquisti, prova e recensioni</h2><p>Apple gestisce la prova gratuita di 7 giorni, l’acquisto unico, il ripristino e le recensioni sul Mac App Store secondo l’<a href="https://www.apple.com/legal/privacy/">Informativa sulla privacy di Apple</a>. Microsoft gestisce gli acquisti sul Microsoft Store secondo l’<a href="https://privacy.microsoft.com/">Informativa sulla privacy di Microsoft</a>. Typeflip non riceve mai dati di pagamento.</p></section><section class="card" id="it-support"><h2><span class="num">6</span>Email di supporto</h2><p>Se scrivi volontariamente a <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>, il tuo indirizzo e messaggio sono usati solo per risponderti e vengono eliminati su richiesta.</p></section><section class="card" id="it-rights"><h2><span class="num">7</span>Minori e diritti internazionali (GDPR / UK GDPR / CCPA)</h2><p><strong>Minori:</strong> Typeflip non raccoglie dati personali da nessuno, inclusi i minori di 13 (o 16) anni.</p><p><strong>GDPR, UK GDPR e CCPA:</strong> poiché Typeflip non raccoglie né vende dati personali, mantieni il pieno controllo locale. Per richieste relative alle email di supporto scrivi a <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>.</p></section><section class="card" id="it-changes"><h2><span class="num">8</span>Modifiche e contatti</h2><p><strong>Data di entrata in vigore:</strong> 21 dicembre 2026. Eventuali modifiche verranno pubblicate su questa pagina prima del rilascio di nuove versioni.</p><p><strong>Contatto:</strong> <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></p></section></div>
+  </div>
+  <footer class="footer">
+    <span>Typeflip · Privacy locale</span>
+    <span><a href="index.html#it">Supporto e guida</a> · <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></span>
+  </footer>
+</article><article class="lang-panel" id="de" lang="de" data-title="Typeflip — Datenschutzerklärung" data-other="Hilfe &amp; Anleitung">
+  <div class="hero">
+    <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" class="tf-icon">
+  <defs>
+    <linearGradient id="tf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7790"/>
+      <stop offset="35%" stop-color="#e044a5"/>
+      <stop offset="72%" stop-color="#9239e9"/>
+      <stop offset="100%" stop-color="#553ade"/>
+    </linearGradient>
+    <linearGradient id="tf-cap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3ecff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#tf-bg)"/>
+  <rect x="13" y="15" width="38" height="35" rx="8.5" fill="#d9c3f7" opacity="0.72"/>
+  <rect x="13" y="13" width="38" height="34" rx="8.5" fill="url(#tf-cap)"/>
+  <g fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 25h21m-5.5-5 5.5 5-5.5 5" stroke="#ca3094"/>
+    <path d="M43 35H22m5.5-5-5.5 5 5.5 5" stroke="#6533d9"/>
+  </g>
+</svg>
+    <div class="hero-copy">
+      <h1>Datenschutzerklärung</h1>
+      <p>Typeflip prüft und korrigiert Tastaturbelegungen ausschließlich lokal auf Ihrem Gerät. Wir erheben keine personenbezogenen Daten, nutzen keine Analyse- oder Werbedienste und übertragen niemals Ihre Eingaben.</p>
+      <div class="badges"><span class="badge ok">Keine Datenerfassung</span><span class="badge">100% offline</span><span class="badge">Stand: 21. Dezember 2026</span></div>
+    </div>
+  </div>
+  <div class="layout">
+    <aside class="toc" aria-label="Auf dieser Seite"><div class="toc-title">Auf dieser Seite</div><a href="#de-summary">1. Überblick: „Keine Daten erfasst“</a><a href="#de-keyboard">2. Tastatureingabe, Bedienungshilfen &amp; Zwischenablage</a><a href="#de-secure">3. Passwortfelder &amp; Sichere Eingabe</a><a href="#de-storage">4. Lokale Speicherung &amp; Löschung</a><a href="#de-purchases">5. Käufe, Testphase &amp; Bewertungen</a><a href="#de-support">6. Support-E-Mails</a><a href="#de-rights">7. Kinderschutz &amp; internationale Rechte (DSGVO / UK GDPR / CCPA)</a><a href="#de-changes">8. Änderungen &amp; Kontakt</a></aside>
+    <div class="content"><section class="card" id="de-summary"><h2><span class="num">1</span>Überblick: „Keine Daten erfasst“</h2><p>Gemäß den Datenschutzangaben im Apple App Store (App Privacy) gehört Typeflip zur Kategorie <strong>Keine Daten erfasst (Data Not Collected)</strong>. Wir erheben, speichern, verkaufen oder teilen weder personenbezogene Daten noch Nutzungsanalysen, Absturztelemetrie oder Werbe-IDs.</p><p>Typeflip enthält keine Drittanbieter-SDKs oder Tracker. Die Mac-App-Store-Version besitzt keine eigene Netzwerkberechtigung; jegliche Netzwerkkommunikation erfolgt ausschließlich über Apples StoreKit für Testphase, Kauf oder Wiederherstellung.</p><div class="callout ok">Kurz gesagt: Alles, was Sie tippen, bleibt auf Ihrem Mac oder Windows-PC. Typeflip betreibt keine Server.</div></section><section class="card" id="de-keyboard"><h2><span class="num">2</span>Tastatureingabe, Bedienungshilfen &amp; Zwischenablage</h2><p>Um falsch getippte Wörter in Echtzeit zu erkennen und zu korrigieren, benötigt Typeflip unter macOS die Freigabe <strong>Bedienungshilfen</strong> (Systemeinstellungen → Datenschutz &amp; Sicherheit → Bedienungshilfen) bzw. verarbeitet Tastaturereignisse unter Windows. Diese Berechtigung dient <strong>ausschließlich</strong> dazu, das gerade getippte Wort, die aktive App und Tastaturbelegung zu erkennen und das Wort zu ersetzen.</p><p>Die gesamte Analyse läuft flüchtig im Arbeitsspeicher (RAM) mit lokalen Systemwörterbüchern und 8 integrierten Häufigkeitstabellen (EN, RU, UK, DE, IT, ES, FR, PL). Eingaben werden <strong>niemals auf die Festplatte geschrieben</strong> oder ins Internet gesendet.</p><ul><li>Die Willkommens-Demo funktioniert im eigenen Testfeld ohne systemweiten Tastaturzugriff.</li><li>Satzanfang-Großschreibung: prüft ggf. bis zu 32 vorherige Zeichen nahe dem Cursor im RAM und verwirft sie sofort.</li><li>Manuelle Umwandlung (Doppel-Umschalt / Kurzbefehl): liest markierten Text; wenn eine App keine Auswahl über Bedienungshilfen meldet, kann Typeflip die Auswahl kurz kopieren und die vorherige Zwischenablage wiederherstellen.</li></ul></section><section class="card" id="de-secure"><h2><span class="num">3</span>Passwortfelder &amp; Sichere Eingabe</h2><p>Typeflip überspringt Korrekturen automatisch, sobald macOS <strong>Secure Input</strong> aktiviert oder ein Feld als Passwortfeld markiert, und meidet ebenso Passwortfelder unter Windows. Passwörter werden niemals gelesen oder verändert.</p><p>Falls eine Drittanbieter-App ein sensibles Feld nicht korrekt markiert, können Sie Typeflip jederzeit über die Menüleiste / Taskleiste pausieren oder beenden.</p></section><section class="card" id="de-storage"><h2><span class="num">4</span>Lokale Speicherung &amp; Löschung</h2><p>Typeflip speichert ausschließlich Ihre eigenen Einstellungen lokal auf Ihrem Computer:</p><ul><li>App-Einstellungen (Belegungen, Empfindlichkeit, Kurzbefehle, Töne, Oberflächensprache).</li><li>App-Regeln sowie Ihre einheitliche Wortliste (manuell hinzugefügte und nach Rückgängig gelernte Wörter).</li><li>Ein lokaler Zähler korrigierter Zeichen und Status der Ersteinrichtung.</li><li>Der kurze Arbeitsspeicher (aktuelles Wort und letzte Rückgängig-Aktion) liegt nur im RAM und wird beim Beenden sofort gelöscht.</li></ul><div class="callout">Lokale Daten löschen: Entfernen Sie Einträge unter Einstellungen → Wörter / Apps, löschen Sie die lokalen Einstellungsdateien (macOS: ~/Library/Containers/com.layoutflip.app; Windows: %APPDATA%\Typeflip\settings.json) oder deinstallieren Sie die App.</div></section><section class="card" id="de-purchases"><h2><span class="num">5</span>Käufe, Testphase &amp; Bewertungen</h2><p>Im Mac App Store wickelt Apple die 7-tägige kostenlose Testphase, den Einmalkauf, Käufe wiederherstellen und Bewertungen gemäß <a href="https://www.apple.com/legal/privacy/">Apples Datenschutzrichtlinie</a> ab. Im Microsoft Store wickelt Microsoft Käufe gemäß <a href="https://privacy.microsoft.com/">Microsofts Datenschutzerklärung</a> ab. Typeflip erhält niemals Zahlungs- oder Kartendaten.</p></section><section class="card" id="de-support"><h2><span class="num">6</span>Support-E-Mails</h2><p>Wenn Sie freiwillig an <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a> schreiben, verwenden wir Ihre E-Mail ausschließlich zur Beantwortung Ihrer Anfrage und löschen sie auf Wunsch.</p></section><section class="card" id="de-rights"><h2><span class="num">7</span>Kinderschutz &amp; internationale Rechte (DSGVO / UK GDPR / CCPA)</h2><p><strong>Kinder:</strong> Typeflip erhebt von niemandem personenbezogene Daten, auch nicht von Kindern unter 13 bzw. 16 Jahren.</p><p><strong>DSGVO, UK GDPR &amp; CCPA:</strong> Da Typeflip keine personenbezogenen Daten sammelt oder verkauft, behalten Sie volle lokale Kontrolle. Für Anfragen zu Support-E-Mails kontaktieren Sie <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>.</p></section><section class="card" id="de-changes"><h2><span class="num">8</span>Änderungen &amp; Kontakt</h2><p><strong>Stand:</strong> 21. Dezember 2026. Bei Änderungen aktualisieren wir diese Seite vor der Veröffentlichung einer neuen Version.</p><p><strong>Kontakt:</strong> <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></p></section></div>
+  </div>
+  <footer class="footer">
+    <span>Typeflip · Lokaler Datenschutz</span>
+    <span><a href="index.html#de">Hilfe &amp; Anleitung</a> · <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></span>
+  </footer>
+</article><article class="lang-panel" id="fr" lang="fr" data-title="Typeflip — Politique de confidentialité" data-other="Aide et guide">
+  <div class="hero">
+    <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" class="tf-icon">
+  <defs>
+    <linearGradient id="tf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7790"/>
+      <stop offset="35%" stop-color="#e044a5"/>
+      <stop offset="72%" stop-color="#9239e9"/>
+      <stop offset="100%" stop-color="#553ade"/>
+    </linearGradient>
+    <linearGradient id="tf-cap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3ecff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#tf-bg)"/>
+  <rect x="13" y="15" width="38" height="35" rx="8.5" fill="#d9c3f7" opacity="0.72"/>
+  <rect x="13" y="13" width="38" height="34" rx="8.5" fill="url(#tf-cap)"/>
+  <g fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 25h21m-5.5-5 5.5 5-5.5 5" stroke="#ca3094"/>
+    <path d="M43 35H22m5.5-5-5.5 5 5.5 5" stroke="#6533d9"/>
+  </g>
+</svg>
+    <div class="hero-copy">
+      <h1>Politique de confidentialité</h1>
+      <p>Typeflip vérifie et corrige la disposition du clavier uniquement sur votre appareil. Nous ne collectons aucune donnée personnelle, n’utilisons ni analyse ni publicité et ne transmettons jamais ce que vous tapez.</p>
+      <div class="badges"><span class="badge ok">Aucune donnée collectée</span><span class="badge">100% hors ligne</span><span class="badge">En vigueur : 21 déc. 2026</span></div>
+    </div>
+  </div>
+  <div class="layout">
+    <aside class="toc" aria-label="Sur cette page"><div class="toc-title">Sur cette page</div><a href="#fr-summary">1. Résumé : « Données non collectées »</a><a href="#fr-keyboard">2. Saisie clavier, Accessibilité et presse-papiers</a><a href="#fr-secure">3. Champs de mot de passe et Saisie sécurisée</a><a href="#fr-storage">4. Stockage local et suppression</a><a href="#fr-purchases">5. Achats, essai et avis</a><a href="#fr-support">6. E-mails d’assistance</a><a href="#fr-rights">7. Mineurs et droits internationaux (RGPD / UK GDPR / CCPA)</a><a href="#fr-changes">8. Modifications et contact</a></aside>
+    <div class="content"><section class="card" id="fr-summary"><h2><span class="num">1</span>Résumé : « Données non collectées »</h2><p>Selon les définitions de l’App Store d’Apple (App Privacy), Typeflip est une application <strong>Données non collectées (Data Not Collected)</strong>. Nous ne collectons, ne stockons, ne vendons ni ne partageons aucune donnée personnelle, statistique d’utilisation, télémétrie ou identifiant publicitaire.</p><p>Typeflip n’inclut aucun SDK tiers ni traceur. La version Mac App Store ne dispose d’aucun droit réseau propre ; les seuls échanges réseau sont gérés par Apple StoreKit pour l’essai, l’achat ou la restauration.</p><div class="callout ok">En clair : tout ce que vous saisissez reste sur votre Mac ou PC Windows. Typeflip n’a aucun serveur.</div></section><section class="card" id="fr-keyboard"><h2><span class="num">2</span>Saisie clavier, Accessibilité et presse-papiers</h2><p>Pour détecter et corriger en temps réel les mots tapés dans la mauvaise disposition, Typeflip demande l’autorisation <strong>Accessibilité</strong> sur macOS (Réglages Système → Confidentialité et sécurité → Accessibilité) et traite les événements clavier sous Windows. Cette autorisation sert <strong>uniquement</strong> à reconnaître le mot tapé, l’app et la disposition actives, puis à remplacer le mot.</p><p>L’analyse s’effectue temporairement en mémoire vive (RAM) avec les dictionnaires locaux du système et 8 tables de fréquences intégrées (EN, RU, UK, DE, IT, ES, FR, PL). Votre texte <strong>n’est jamais enregistré sur disque</strong> ni envoyé sur Internet.</p><ul><li>La démo de bienvenue fonctionne dans son propre champ sans accès système au clavier.</li><li>Majuscule de début de phrase : peut examiner jusqu’à 32 caractères précédents en RAM puis les effacer aussitôt.</li><li>Conversion manuelle (double Maj / raccourci) : lit la sélection ; si une app n’expose pas la sélection, Typeflip peut brièvement la copier puis restaurer le presse-papiers précédent.</li></ul></section><section class="card" id="fr-secure"><h2><span class="num">3</span>Champs de mot de passe et Saisie sécurisée</h2><p>Typeflip désactive automatiquement la correction lorsque macOS signale <strong>Secure Input</strong> ou un champ mot de passe, et ignore les champs de mot de passe sous Windows. Aucun mot de passe n’est lu ni modifié.</p><p>Si une app tierce omet de marquer un champ sensible, vous pouvez mettre Typeflip en pause ou le quitter à tout moment.</p></section><section class="card" id="fr-storage"><h2><span class="num">4</span>Stockage local et suppression</h2><p>Typeflip conserve uniquement vos réglages sur votre ordinateur :</p><ul><li>Préférences (dispositions, sensibilité, raccourcis, sons, langue de l’interface).</li><li>Règles par application et liste unifiée de Mots (manuels et appris après annulation).</li><li>Compteur local de caractères corrigés et indicateurs d’accueil.</li><li>La mémoire de travail (mot en cours et dernière annulation) reste en RAM et disparaît dès la fermeture de l’app.</li></ul><div class="callout">Supprimer vos données locales : effacez des mots ou règles dans Réglages → Mots / Apps, supprimez le fichier de préférences locales (macOS : ~/Library/Containers/com.layoutflip.app ; Windows : %APPDATA%\Typeflip\settings.json) ou désinstallez l’app.</div></section><section class="card" id="fr-purchases"><h2><span class="num">5</span>Achats, essai et avis</h2><p>Apple gère l’essai gratuit de 7 jours, l’achat unique, la restauration et les avis sur le Mac App Store selon la <a href="https://www.apple.com/legal/privacy/">Politique de confidentialité d’Apple</a>. Microsoft gère les achats sur le Microsoft Store selon la <a href="https://privacy.microsoft.com/">Déclaration de confidentialité Microsoft</a>. Typeflip ne reçoit jamais vos données bancaires.</p></section><section class="card" id="fr-support"><h2><span class="num">6</span>E-mails d’assistance</h2><p>Si vous écrivez volontairement à <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>, votre adresse et message servent uniquement à vous répondre et sont supprimés sur demande.</p></section><section class="card" id="fr-rights"><h2><span class="num">7</span>Mineurs et droits internationaux (RGPD / UK GDPR / CCPA)</h2><p><strong>Enfants :</strong> Typeflip ne collecte aucune donnée personnelle, y compris auprès des enfants de moins de 13 (ou 16) ans.</p><p><strong>RGPD, UK GDPR et CCPA :</strong> aucune donnée personnelle n’étant collectée ni vendue, vous gardez un contrôle local total. Pour toute question, contactez <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>.</p></section><section class="card" id="fr-changes"><h2><span class="num">8</span>Modifications et contact</h2><p><strong>Date d’entrée en vigueur :</strong> 21 décembre 2026. Toute mise à jour sera publiée sur cette page avant toute nouvelle version.</p><p><strong>Contact :</strong> <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></p></section></div>
+  </div>
+  <footer class="footer">
+    <span>Typeflip · Confidentialité locale</span>
+    <span><a href="index.html#fr">Aide et guide</a> · <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></span>
+  </footer>
+</article><article class="lang-panel" id="pt" lang="pt" data-title="Typeflip — Política de Privacidade" data-other="Suporte e guia">
+  <div class="hero">
+    <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" class="tf-icon">
+  <defs>
+    <linearGradient id="tf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7790"/>
+      <stop offset="35%" stop-color="#e044a5"/>
+      <stop offset="72%" stop-color="#9239e9"/>
+      <stop offset="100%" stop-color="#553ade"/>
+    </linearGradient>
+    <linearGradient id="tf-cap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3ecff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#tf-bg)"/>
+  <rect x="13" y="15" width="38" height="35" rx="8.5" fill="#d9c3f7" opacity="0.72"/>
+  <rect x="13" y="13" width="38" height="34" rx="8.5" fill="url(#tf-cap)"/>
+  <g fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 25h21m-5.5-5 5.5 5-5.5 5" stroke="#ca3094"/>
+    <path d="M43 35H22m5.5-5-5.5 5 5.5 5" stroke="#6533d9"/>
+  </g>
+</svg>
+    <div class="hero-copy">
+      <h1>Política de Privacidade</h1>
+      <p>O Typeflip verifica e corrige o layout do teclado apenas no seu dispositivo. Não coletamos dados pessoais, não usamos análises nem anúncios e nunca enviamos o que você digita.</p>
+      <div class="badges"><span class="badge ok">Dados não coletados</span><span class="badge">100% offline</span><span class="badge">Em vigor: 21 dez 2026</span></div>
+    </div>
+  </div>
+  <div class="layout">
+    <aside class="toc" aria-label="Nesta página"><div class="toc-title">Nesta página</div><a href="#pt-summary">1. Resumo: “Dados não coletados”</a><a href="#pt-keyboard">2. Entrada de teclado, Acessibilidade e área de transferência</a><a href="#pt-secure">3. Campos de senha e Entrada Segura</a><a href="#pt-storage">4. Armazenamento local e exclusão</a><a href="#pt-purchases">5. Compras, teste e avaliações</a><a href="#pt-support">6. E-mails de suporte</a><a href="#pt-rights">7. Privacidade infantil e direitos internacionais (GDPR / LGPD / CCPA)</a><a href="#pt-changes">8. Alterações e contato</a></aside>
+    <div class="content"><section class="card" id="pt-summary"><h2><span class="num">1</span>Resumo: “Dados não coletados”</h2><p>Conforme as definições da Apple App Store (App Privacy), o Typeflip é um app de <strong>Dados não coletados (Data Not Collected)</strong>. Não coletamos, armazenamos, vendemos nem compartilhamos dados pessoais, análises de uso, telemetria de falhas ou identificadores de publicidade.</p><p>O Typeflip não contém SDKs de terceiros nem rastreadores. A versão da Mac App Store não tem permissão de cliente de rede própria; as únicas conexões são feitas pelo StoreKit da Apple para teste, compra ou restauração.</p><div class="callout ok">Em resumo: tudo o que você digita permanece no seu Mac ou PC Windows. O Typeflip não possui servidores.</div></section><section class="card" id="pt-keyboard"><h2><span class="num">2</span>Entrada de teclado, Acessibilidade e área de transferência</h2><p>Para detectar e corrigir em tempo real palavras digitadas no layout errado, o Typeflip solicita permissão de <strong>Acessibilidade</strong> no macOS (Ajustes do Sistema → Privacidade e Segurança → Acessibilidade) e processa eventos de teclado no Windows. Isso é usado <strong>exclusivamente</strong> para reconhecer a palavra digitada, o app e o layout ativos e substituir a palavra.</p><p>A análise ocorre de forma temporária na memória RAM usando dicionários locais do sistema e 8 tabelas de frequência integradas (EN, RU, UK, DE, IT, ES, FR, PL). O texto digitado <strong>nunca é gravado em disco</strong> nem enviado pela internet.</p><ul><li>A demonstração de boas-vindas funciona no próprio campo sem acesso global ao teclado.</li><li>Maiúscula inicial de frase: pode verificar até 32 caracteres anteriores em RAM e descartá-los imediatamente.</li><li>Conversão manual (Shift duplo / atalho): lê o texto selecionado; quando o app não expõe a seleção, pode copiá-la brevemente e restaurar a área de transferência anterior.</li></ul></section><section class="card" id="pt-secure"><h2><span class="num">3</span>Campos de senha e Entrada Segura</h2><p>O Typeflip ignora automaticamente a correção quando o macOS ativa <strong>Secure Input</strong> ou marca um campo de senha, e também ignora campos de senha no Windows. Senhas nunca são lidas ou alteradas.</p><p>Se um app de terceiros não marcar um campo sensível, você pode pausar ou encerrar o Typeflip a qualquer momento.</p></section><section class="card" id="pt-storage"><h2><span class="num">4</span>Armazenamento local e exclusão</h2><p>O Typeflip armazena apenas suas próprias preferências no seu computador:</p><ul><li>Preferências do app (layouts, sensibilidade, atalhos, sons, idioma da interface).</li><li>Regras por aplicativo e sua lista unificada de Palavras (manuais e aprendidas após desfazer).</li><li>Contador local de caracteres corrigidos e indicadores iniciais.</li><li>A memória temporária (palavra atual e último desfazer) existe apenas na RAM e é limpa ao encerrar o app.</li></ul><div class="callout">Como apagar dados locais: remova palavras ou regras em Ajustes → Palavras / Apps, apague o arquivo de preferências locais (macOS: ~/Library/Containers/com.layoutflip.app; Windows: %APPDATA%\Typeflip\settings.json) ou desinstale o app.</div></section><section class="card" id="pt-purchases"><h2><span class="num">5</span>Compras, teste e avaliações</h2><p>A Apple gerencia o teste grátis de 7 dias, a compra única, a restauração e as avaliações na Mac App Store segundo a <a href="https://www.apple.com/legal/privacy/">Política de Privacidade da Apple</a>. A Microsoft gerencia compras na Microsoft Store sob a <a href="https://privacy.microsoft.com/">Declaração de Privacidade da Microsoft</a>. O Typeflip nunca recebe dados de cartão.</p></section><section class="card" id="pt-support"><h2><span class="num">6</span>E-mails de suporte</h2><p>Se você enviar um e-mail voluntariamente para <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>, usamos seu endereço e mensagem apenas para responder e apagamos mediante solicitação.</p></section><section class="card" id="pt-rights"><h2><span class="num">7</span>Privacidade infantil e direitos internacionais (GDPR / LGPD / CCPA)</h2><p><strong>Crianças:</strong> o Typeflip não coleta dados pessoais de ninguém, incluindo menores de 13 (ou 16) anos.</p><p><strong>GDPR, UK GDPR, LGPD e CCPA:</strong> como não coletamos nem vendemos dados pessoais, você mantém controle local total. Dúvidas: <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>.</p></section><section class="card" id="pt-changes"><h2><span class="num">8</span>Alterações e contato</h2><p><strong>Data de vigência:</strong> 21 de dezembro de 2026. Eventuais alterações serão publicadas nesta página antes de novas versões.</p><p><strong>Contato:</strong> <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></p></section></div>
+  </div>
+  <footer class="footer">
+    <span>Typeflip · Privacidade local</span>
+    <span><a href="index.html#pt">Suporte e guia</a> · <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></span>
+  </footer>
+</article><article class="lang-panel" id="pl" lang="pl" data-title="Typeflip — Polityka prywatności" data-other="Pomoc i poradnik">
+  <div class="hero">
+    <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" class="tf-icon">
+  <defs>
+    <linearGradient id="tf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7790"/>
+      <stop offset="35%" stop-color="#e044a5"/>
+      <stop offset="72%" stop-color="#9239e9"/>
+      <stop offset="100%" stop-color="#553ade"/>
+    </linearGradient>
+    <linearGradient id="tf-cap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3ecff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#tf-bg)"/>
+  <rect x="13" y="15" width="38" height="35" rx="8.5" fill="#d9c3f7" opacity="0.72"/>
+  <rect x="13" y="13" width="38" height="34" rx="8.5" fill="url(#tf-cap)"/>
+  <g fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 25h21m-5.5-5 5.5 5-5.5 5" stroke="#ca3094"/>
+    <path d="M43 35H22m5.5-5-5.5 5 5.5 5" stroke="#6533d9"/>
+  </g>
+</svg>
+    <div class="hero-copy">
+      <h1>Polityka prywatności</h1>
+      <p>Typeflip sprawdza i poprawia układ klawiatury wyłącznie lokalnie na Twoim urządzeniu. Nie zbieramy danych osobowych, nie używamy analityki ani reklam i nigdy nie wysyłamy tego, co piszesz.</p>
+      <div class="badges"><span class="badge ok">Brak zbierania danych</span><span class="badge">100% offline</span><span class="badge">Obowiązuje od: 21 gru 2026</span></div>
+    </div>
+  </div>
+  <div class="layout">
+    <aside class="toc" aria-label="Na tej stronie"><div class="toc-title">Na tej stronie</div><a href="#pl-summary">1. Podsumowanie: „Dane nie są gromadzone”</a><a href="#pl-keyboard">2. Klawiatura, Dostępność i schowek</a><a href="#pl-secure">3. Pola haseł i Bezpieczne wprowadzanie</a><a href="#pl-storage">4. Przechowywanie lokalne i usuwanie danych</a><a href="#pl-purchases">5. Zakupy, okres próbny i opinie</a><a href="#pl-support">6. Wiadomości do wsparcia</a><a href="#pl-rights">7. Prywatność dzieci i prawa międzynarodowe (RODO / UK GDPR / CCPA)</a><a href="#pl-changes">8. Zmiany polityki i kontakt</a></aside>
+    <div class="content"><section class="card" id="pl-summary"><h2><span class="num">1</span>Podsumowanie: „Dane nie są gromadzone”</h2><p>Zgodnie z definicjami Apple App Store (App Privacy) Typeflip należy do kategorii <strong>Dane nie są gromadzone (Data Not Collected)</strong>. Nie zbieramy, nie przechowujemy, nie sprzedajemy ani nie udostępniamy danych osobowych, statystyk użycia, telemetrii ani identyfikatorów reklamowych.</p><p>Typeflip nie zawiera żadnych zewnętrznych SDK ani trackerów. Wersja z Mac App Store nie ma własnych uprawnień sieciowych — jedyna komunikacja sieciowa odbywa się w Apple StoreKit podczas okresu próbnego, zakupu lub przywracania zakupu.</p><div class="callout ok">W skrócie: wszystko, co piszesz, zostaje na Twoim Macu lub komputerze z Windows. Typeflip nie ma serwerów.</div></section><section class="card" id="pl-keyboard"><h2><span class="num">2</span>Klawiatura, Dostępność i schowek</h2><p>Aby w czasie rzeczywistym rozpoznawać i poprawiać słowa wpisane w złym układzie, Typeflip prosi o uprawnienie <strong>Dostępność</strong> w macOS (Ustawienia systemowe → Prywatność i ochrona → Dostępność) oraz przetwarza zdarzenia klawiatury w Windows. Służy to <strong>wyłącznie</strong> do rozpoznania właśnie wpisanego słowa, aktywnej aplikacji i układu oraz zamiany słowa.</p><p>Cała analiza działa ulotnie w pamięci RAM przy użyciu lokalnych słowników systemowych i 8 wbudowanych tabel częstości (EN, RU, UK, DE, IT, ES, FR, PL). Wpisywany tekst <strong>nigdy nie jest zapisywany na dysku</strong> ani przesyłany przez sieć.</p><ul><li>Demo powitalne działa we własnym polu bez systemowego dostępu do klawiatury.</li><li>Wielka litera na początku zdania: może sprawdzić w pamięci RAM do 32 poprzednich znaków przy kursorze i natychmiast je odrzucić.</li><li>Ręczna konwersja zaznaczenia (podwójny Shift / skrót): odczytuje zaznaczony tekst; jeśli aplikacja nie udostępnia zaznaczenia, może je na chwilę skopiować i przywrócić poprzedni schowek.</li></ul></section><section class="card" id="pl-secure"><h2><span class="num">3</span>Pola haseł i Bezpieczne wprowadzanie</h2><p>Typeflip automatycznie pomija korektę, gdy macOS włączy <strong>Secure Input</strong> lub oznaczy pole jako hasło, a także pomija pola haseł w Windows. Hasła nigdy nie są odczytywane ani zmieniane.</p><p>Jeśli aplikacja zewnętrzna nie oznaczy wrażliwego pola, możesz w każdej chwili wstrzymać lub zamknąć Typeflip.</p></section><section class="card" id="pl-storage"><h2><span class="num">4</span>Przechowywanie lokalne i usuwanie danych</h2><p>Typeflip przechowuje wyłącznie Twoje własne ustawienia na Twoim komputerze:</p><ul><li>Preferencje aplikacji (układy, czułość, skróty, dźwięki, język interfejsu).</li><li>Reguły aplikacji oraz ujednoliconą listę Słów (dodanych ręcznie i zapamiętanych po cofnięciu).</li><li>Lokalny licznik poprawionych znaków i flagi ekranu powitalnego.</li><li>Krótka pamięć robocza (bieżące słowo i ostatnie cofnięcie) istnieje wyłącznie w RAM i znika natychmiast po zamknięciu aplikacji.</li></ul><div class="callout">Jak usunąć dane lokalne: usuń słowa lub reguły w Ustawienia → Słowa / Aplikacje, usuń plik ustawień lokalnych (macOS: ~/Library/Containers/com.layoutflip.app; Windows: %APPDATA%\Typeflip\settings.json) albo odinstaluj aplikację.</div></section><section class="card" id="pl-purchases"><h2><span class="num">5</span>Zakupy, okres próbny i opinie</h2><p>Apple obsługuje 7-dniowy bezpłatny okres próbny, jednorazowy zakup, przywracanie zakupów i opinie w Mac App Store zgodnie z <a href="https://www.apple.com/legal/privacy/">Polityką prywatności Apple</a>. Microsoft obsługuje zakupy w Microsoft Store zgodnie z <a href="https://privacy.microsoft.com/">Oświadczeniem o prywatności Microsoft</a>. Typeflip nigdy nie otrzymuje danych karty płatniczej.</p></section><section class="card" id="pl-support"><h2><span class="num">6</span>Wiadomości do wsparcia</h2><p>Jeśli dobrowolnie napiszesz na <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>, Twój adres i wiadomość służą wyłącznie do udzielenia odpowiedzi i są usuwane na żądanie.</p></section><section class="card" id="pl-rights"><h2><span class="num">7</span>Prywatność dzieci i prawa międzynarodowe (RODO / UK GDPR / CCPA)</h2><p><strong>Dzieci:</strong> Typeflip nie zbiera danych osobowych od nikogo, w tym dzieci poniżej 13 (lub 16) roku życia.</p><p><strong>RODO, UK GDPR i CCPA:</strong> ponieważ aplikacja nie zbiera ani nie sprzedaje danych osobowych, zachowujesz pełną kontrolę lokalną. Kontakt: <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a>.</p></section><section class="card" id="pl-changes"><h2><span class="num">8</span>Zmiany polityki i kontakt</h2><p><strong>Data wejścia w życie:</strong> 21 grudnia 2026 r. Wszelkie zmiany opublikujemy na tej stronie przed wydaniem nowej wersji.</p><p><strong>Kontakt:</strong> <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></p></section></div>
+  </div>
+  <footer class="footer">
+    <span>Typeflip · Lokalna prywatność</span>
+    <span><a href="index.html#pl">Pomoc i poradnik</a> · <a href="mailto:solano@tuta.io?subject=Typeflip%20Privacy">solano@tuta.io</a></span>
+  </footer>
+</article>
+</main>
+<script>
+(function(){
+  var langs = ["en","ru","uk","es","it","de","fr","pt","pl"];
+  function pickLang(){
+    var h = (location.hash || "").replace(/^#/, "").toLowerCase();
+    var base = h.split("-")[0];
+    if (langs.indexOf(base) !== -1) return { lang: base, anchor: h.indexOf("-") !== -1 ? h : null };
+    var nav = (navigator.language || "en").slice(0,2).toLowerCase();
+    return { lang: langs.indexOf(nav) !== -1 ? nav : "en", anchor: null };
+  }
+  function apply(){
+    var p = pickLang();
+    document.documentElement.lang = p.lang;
+    var panels = document.querySelectorAll(".lang-panel");
+    for (var i=0;i<panels.length;i++){
+      var on = panels[i].id === p.lang;
+      panels[i].classList.toggle("active", on);
+      if (on){
+        document.title = panels[i].getAttribute("data-title");
+        var other = document.getElementById("other-page");
+        if (other){
+          other.href = "index.html#" + p.lang;
+          other.textContent = panels[i].getAttribute("data-other");
+        }
+      }
+    }
+    var links = document.querySelectorAll(".langbar a");
+    for (var j=0;j<links.length;j++){
+      links[j].classList.toggle("active", links[j].getAttribute("data-lang") === p.lang);
+    }
+    if (p.anchor){
+      var el = document.getElementById(p.anchor);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }
+  window.addEventListener("hashchange", apply);
+  apply();
+})();
+</script>
+</body>
+</html>
